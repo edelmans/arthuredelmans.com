@@ -1,0 +1,8 @@
+/assets/*
+  Cache-Control: public, max-age=86400
+/founder/*
+  Cache-Control: public, max-age=86400
+/logos/*
+  Cache-Control: public, max-age=86400
+/stills/*
+  Cache-Control: public, max-age=86400
